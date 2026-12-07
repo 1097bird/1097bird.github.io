@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="파스타 전문점 SEMOLA의 크리스마스 식탁">
+    <title>크리스마스 초대장 · SEMOLA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="invitation-wrap">
+        <a class="skip-link" href="#main">본문 바로가기</a>
+<!-- 메인·메뉴판과 공통으로 사용하는 GNB -->
+        <div id="index-wrap" class="menu-masthead">
+            <header class="semola-header">
+            <nav aria-label="주 메뉴">
+                    <a href="menu.html" lang="en">MENU</a>
+                    <a id="semola-wordmark" class="mast-logo footer-brand" href="index.html" aria-label="SEMOLA 홈">SEMOLA</a>
+                    <a href="invitation.html" lang="en" aria-current="page">INVITATION</a>
+            </nav>
+            </header>
+        </div>
+        <main id="main">
+            <section class="shell invitation-heading" aria-labelledby="invitation-title">
+                <p class="eyebrow">UNA LETTERA DI NATALE</p>
+                <h1 class="section-title" id="invitation-title">크리스마스 초대장</h1>
+                <p>사랑하는 사람과 함께 보낼 크리스마스를 위해 초대장을 직접 꾸며보세요.</p>
+            </section>
+            <div class="shell invitation-workspace">
+                <input class="filter-checkbox sr-only" type="radio" name="preset" id="paper-red" aria-label="토마토 레드" checked>
+                <input class="filter-checkbox sr-only" type="radio" name="preset" id="paper-green" aria-label="바질 그린">
+                <input class="filter-checkbox sr-only" type="checkbox" id="add-star" aria-label="별 스티커" checked>
+                <input class="filter-checkbox sr-only" type="checkbox" id="add-tree" aria-label="트리 스티커">
+                <input class="filter-checkbox sr-only" type="checkbox" id="add-bow" aria-label="리본 스티커" checked>
+                <input class="filter-checkbox sr-only" type="checkbox" id="add-heart" aria-label="하트 스티커">
+                <aside class="invitation-controls" aria-label="초대장 꾸미기 도구">
+                    <section class="tool-group" aria-labelledby="presets">
+                        <h2 id="presets">편지지</h2>
+                        <div class="filter-controls">
+                            <label class="filter-btn paper-option" for="paper-red"><span class="swatch swatch-red"></span>토마토 레드</label>
+                            <label class="filter-btn paper-option" for="paper-green"><span class="swatch swatch-green"></span>바질 그린</label>
+                        </div>
+                    </section>
+                    <section class="tool-group" aria-labelledby="stickers">
+                        <h2 id="stickers">스티커</h2>
+                        <div class="filter-controls sticker-options">
+                            <label class="filter-btn" for="add-star"><span aria-hidden="true">✷</span>별</label>
+                            <label class="filter-btn" for="add-tree"><span aria-hidden="true">♠</span>트리</label>
+                            <label class="filter-btn" for="add-bow"><span aria-hidden="true">⋈</span>리본</label>
+                            <label class="filter-btn" for="add-heart"><span aria-hidden="true">♥</span>하트</label>
+                        </div>
+                    </section>
+                    <section class="tool-group print-help" aria-labelledby="save-title">
+                        <h2 id="save-title">PDF로 저장</h2>
+                        <p>편지지 위 문구를 눌러 수정하세요. 완성되면 <kbd>Ctrl</kbd> + <kbd>P</kbd>를 누른 뒤 <strong>PDF로 저장</strong>을 선택하세요.</p>
+                        <p class="helper">색상과 무늬까지 저장하려면 인쇄 설정에서 배경 그래픽을 켜 주세요.</p>
+                    </section>
+                </aside>
+                <div class="letter-stage">
+                    <article class="letter" aria-labelledby="letter-name">
+                        <div class="letter-inner">
+                            <div class="letter-top"><span>SEMOLA</span><span>12.01–12.31</span></div>
+                            <p class="letter-kicker">YOU’RE INVITED</p>
+                            <h2 id="letter-name">Buon Natale!</h2>
+                            <p class="edit-to"><span>To.</span> <span class="editable" role="textbox" aria-label="받는 사람" contenteditable="plaintext-only" spellcheck="false">함께하고 싶은 사람에게</span></p>
+                            <div class="editable edit-message" role="textbox" aria-label="초대장 메시지" aria-multiline="true" contenteditable="plaintext-only" spellcheck="false">우리 크리스마스에 파스타 먹으러 갈래?<br>따뜻한 한 끼를 함께 나누고 싶어.</div>
+                            <p class="edit-from"><span>From.</span> <span class="editable" role="textbox" aria-label="보내는 사람" contenteditable="plaintext-only" spellcheck="false">너를 초대하는 사람</span></p>
+                            <p class="letter-offer">초대장을 매장에서 보여주시면 파스타 15% 할인</p>
+                            <span class="letter-sticker letter-star" aria-hidden="true">✷</span>
+                            <span class="letter-sticker letter-tree" aria-hidden="true"><i></i></span>
+                            <span class="letter-sticker letter-bow" aria-hidden="true">⋈</span>
+                            <span class="letter-sticker letter-heart" aria-hidden="true">♥</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <section class="shell event-details" aria-labelledby="event-details-title">
+                <h2 id="event-details-title">초대장 사용 안내</h2>
+                <p>2026년 12월 1일~31일, 주문할 때 완성한 초대장을 보여주세요. 초대장 한 장당 파스타 주문 금액의 15%를 할인해 드려요.</p>
+            </section>
+        </main>
+        <footer>
+            <div class="shell footer-inner">
+                <a class="footer-brand" href="index.html">SEMOLA <span>ITALIAN PASTA</span></a>
+                <nav aria-label="하단 메뉴">
+                    <ul>
+                        <li><a href="index.html">홈</a></li>
+                        <li><a href="menu.html">메뉴판</a></li>
+                        <li><a href="invitation.html">초대장 만들기</a></li>
+                    </ul>
+                </nav>
+                <p>© 2026 SEMOLA · 기말 웹퍼블리싱 프로젝트</p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

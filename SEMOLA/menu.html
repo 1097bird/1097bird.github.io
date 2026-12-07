@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="파스타 전문점 SEMOLA의 크리스마스 식탁">
+    <title>메뉴판 · SEMOLA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="menu-wrap">
+        <a class="skip-link" href="#main">본문 바로가기</a>
+<!-- 메인과 공통으로 사용하는 GNB -->
+<div id="index-wrap" class="menu-masthead">
+<header class="semola-header">
+            <nav aria-label="주 메뉴">
+    <a href="menu.html" lang="en" aria-current="page">MENU</a>
+    <a id="semola-wordmark" class="mast-logo footer-brand" href="index.html" aria-label="SEMOLA 홈">SEMOLA</a>
+    <a href="invitation.html" lang="en">INVITATION</a>
+            </nav>
+        </header>
+</div>
+        <main id="main" class="pasta-gallery">
+            <h1 lang="en">Menu</h1>
+            <!-- 파스타 메뉴 가로 슬라이드 -->
+            <section aria-labelledby="pasta-title">
+                <h2 id="pasta-title" lang="en">Pasta</h2>
+                <ul class="dish-track" tabindex="0" aria-label="파스타 메뉴 가로 보기">
+                    <li>
+                        <a class="dish-open" id="card-rose" href="#photo-rose">
+                            <img src="img/menu-rose.jpg" alt="" width="1000" height="1000">
+                            <strong>새우 로제 스파게티</strong><span>19,800원</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="dish-open" id="card-truffle" href="#photo-truffle">
+                            <img src="img/menu-truffle.jpg" alt="" width="1000" height="1000">
+                            <strong>트러플 버섯 파스타</strong><span>21,800원</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="dish-open" id="card-tomato" href="#photo-tomato">
+                            <img src="img/menu-tomato.jpg" alt="" width="1000" height="1000">
+                            <strong>포모도로 스파게티</strong><span>15,800원</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="dish-open" id="card-pesto" href="#photo-pesto">
+                            <img src="img/menu-pesto.jpg" alt="" width="1000" height="1000">
+                            <strong>바질페스토 링귀네</strong><span>18,800원</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="dish-open" id="card-penne" href="#photo-penne">
+                            <img src="img/menu-penne.jpg" alt="" width="1000" height="1000">
+                            <strong>아라비아타 펜네</strong><span>16,800원</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="dish-open" id="card-aglio" href="#photo-aglio">
+                            <img src="img/menu-aglio.jpg" alt="" width="1000" height="1000">
+                            <strong>알리오 올리오</strong><span>14,800원</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+            <!-- 사진 확대 · 이전/다음 메뉴 -->
+            <section class="dish-slide" id="photo-rose" role="dialog" aria-label="새우 로제 스파게티" tabindex="-1">
+                <a class="dish-close" href="#card-rose" aria-label="닫기">×</a>
+                <img src="img/menu-rose.jpg" alt="새우 로제 스파게티">
+                <div class="slide-caption">
+                    <a href="#photo-aglio" aria-label="이전 메뉴">‹</a>
+                    <p><strong>새우 로제 스파게티</strong><span>19,800원</span></p>
+                    <a href="#photo-truffle" aria-label="다음 메뉴">›</a>
+                </div>
+            </section>
+            <section class="dish-slide" id="photo-truffle" role="dialog" aria-label="트러플 버섯 파스타" tabindex="-1">
+                <a class="dish-close" href="#card-truffle" aria-label="닫기">×</a>
+                <img src="img/menu-truffle.jpg" alt="트러플 버섯 파스타">
+                <div class="slide-caption">
+                    <a href="#photo-rose" aria-label="이전 메뉴">‹</a>
+                    <p><strong>트러플 버섯 파스타</strong><span>21,800원</span></p>
+                    <a href="#photo-tomato" aria-label="다음 메뉴">›</a>
+                </div>
+            </section>
+            <section class="dish-slide" id="photo-tomato" role="dialog" aria-label="포모도로 스파게티" tabindex="-1">
+                <a class="dish-close" href="#card-tomato" aria-label="닫기">×</a>
+                <img src="img/menu-tomato.jpg" alt="포모도로 스파게티">
+                <div class="slide-caption">
+                    <a href="#photo-truffle" aria-label="이전 메뉴">‹</a>
+                    <p><strong>포모도로 스파게티</strong><span>15,800원</span></p>
+                    <a href="#photo-pesto" aria-label="다음 메뉴">›</a>
+                </div>
+            </section>
+            <section class="dish-slide" id="photo-pesto" role="dialog" aria-label="바질페스토 링귀네" tabindex="-1">
+                <a class="dish-close" href="#card-pesto" aria-label="닫기">×</a>
+                <img src="img/menu-pesto.jpg" alt="바질페스토 링귀네">
+                <div class="slide-caption">
+                    <a href="#photo-tomato" aria-label="이전 메뉴">‹</a>
+                    <p><strong>바질페스토 링귀네</strong><span>18,800원</span></p>
+                    <a href="#photo-penne" aria-label="다음 메뉴">›</a>
+                </div>
+            </section>
+            <section class="dish-slide" id="photo-penne" role="dialog" aria-label="아라비아타 펜네" tabindex="-1">
+                <a class="dish-close" href="#card-penne" aria-label="닫기">×</a>
+                <img src="img/menu-penne.jpg" alt="아라비아타 펜네">
+                <div class="slide-caption">
+                    <a href="#photo-pesto" aria-label="이전 메뉴">‹</a>
+                    <p><strong>아라비아타 펜네</strong><span>16,800원</span></p>
+                    <a href="#photo-aglio" aria-label="다음 메뉴">›</a>
+                </div>
+            </section>
+            <section class="dish-slide" id="photo-aglio" role="dialog" aria-label="알리오 올리오" tabindex="-1">
+                <a class="dish-close" href="#card-aglio" aria-label="닫기">×</a>
+                <img src="img/menu-aglio.jpg" alt="알리오 올리오">
+                <div class="slide-caption">
+                    <a href="#photo-penne" aria-label="이전 메뉴">‹</a>
+                    <p><strong>알리오 올리오</strong><span>14,800원</span></p>
+                    <a href="#photo-rose" aria-label="다음 메뉴">›</a>
+                </div>
+            </section>
+            <!-- 메뉴별 원재료 · 사진은 좌우 교차 배치 -->
+            <div class="recipe-sequence">
+                <article class="recipe-panel">
+                    <div class="recipe-frame">
+                        <img class="recipe-under" src="img/menu-rose.jpg" alt="" loading="lazy">
+                        <img class="recipe-photo" src="img/menu-rose.jpg" alt="새우 로제 스파게티" loading="lazy">
+                    </div>
+                    <div class="recipe-copy">
+                        <h2 lang="en">Shrimp Rosé</h2>
+                        <p>새우 로제 스파게티</p>
+                        <dl>
+                            <div><dt>파스타</dt><dd>스파게티</dd></div>
+                            <div><dt>주재료</dt><dd>통새우</dd></div>
+                            <div><dt>소스 재료</dt><dd>토마토 · 생크림</dd></div>
+                        </dl>
+                    </div>
+                </article>
+                <article class="recipe-panel">
+                    <div class="recipe-frame">
+                        <img class="recipe-under" src="img/menu-rose.jpg" alt="" loading="lazy">
+                        <img class="recipe-photo" src="img/menu-truffle.jpg" alt="트러플 버섯 파스타" loading="lazy">
+                    </div>
+                    <div class="recipe-copy">
+                        <h2 lang="en">Truffle &amp; Mushroom</h2>
+                        <p>트러플 버섯 파스타</p>
+                        <dl>
+                            <div><dt>파스타</dt><dd>탈리아텔레</dd></div>
+                            <div><dt>주재료</dt><dd>트러플 · 양송이버섯</dd></div>
+                            <div><dt>소스 재료</dt><dd>버터 · 생크림</dd></div>
+                        </dl>
+                    </div>
+                </article>
+                <article class="recipe-panel">
+                    <div class="recipe-frame">
+                        <img class="recipe-under" src="img/menu-truffle.jpg" alt="" loading="lazy">
+                        <img class="recipe-photo" src="img/menu-tomato.jpg" alt="포모도로 스파게티" loading="lazy">
+                    </div>
+                    <div class="recipe-copy">
+                        <h2 lang="en">Pomodoro</h2>
+                        <p>포모도로 스파게티</p>
+                        <dl>
+                            <div><dt>파스타</dt><dd>스파게티</dd></div>
+                            <div><dt>주재료</dt><dd>토마토 · 바질</dd></div>
+                            <div><dt>소스 재료</dt><dd>마늘 · 올리브 오일</dd></div>
+                        </dl>
+                    </div>
+                </article>
+                <article class="recipe-panel">
+                    <div class="recipe-frame">
+                        <img class="recipe-under" src="img/menu-tomato.jpg" alt="" loading="lazy">
+                        <img class="recipe-photo" src="img/menu-pesto.jpg" alt="바질페스토 링귀네" loading="lazy">
+                    </div>
+                    <div class="recipe-copy">
+                        <h2 lang="en">Basil Pesto</h2>
+                        <p>바질페스토 링귀네</p>
+                        <dl>
+                            <div><dt>파스타</dt><dd>링귀네</dd></div>
+                            <div><dt>주재료</dt><dd>바질 · 잣</dd></div>
+                            <div><dt>소스 재료</dt><dd>파르미자노 · 올리브 오일</dd></div>
+                        </dl>
+                    </div>
+                </article>
+                <article class="recipe-panel">
+                    <div class="recipe-frame">
+                        <img class="recipe-under" src="img/menu-pesto.jpg" alt="" loading="lazy">
+                        <img class="recipe-photo" src="img/menu-penne.jpg" alt="아라비아타 펜네" loading="lazy">
+                    </div>
+                    <div class="recipe-copy">
+                        <h2 lang="en">Arrabbiata</h2>
+                        <p>아라비아타 펜네</p>
+                        <dl>
+                            <div><dt>파스타</dt><dd>펜네</dd></div>
+                            <div><dt>주재료</dt><dd>토마토 · 페페론치노</dd></div>
+                            <div><dt>소스 재료</dt><dd>마늘 · 올리브 오일</dd></div>
+                        </dl>
+                    </div>
+                </article>
+                <article class="recipe-panel">
+                    <div class="recipe-frame">
+                        <img class="recipe-under" src="img/menu-penne.jpg" alt="" loading="lazy">
+                        <img class="recipe-photo" src="img/menu-aglio.jpg" alt="알리오 올리오" loading="lazy">
+                    </div>
+                    <div class="recipe-copy">
+                        <h2 lang="en">Aglio e Olio</h2>
+                        <p>알리오 올리오</p>
+                        <dl>
+                            <div><dt>파스타</dt><dd>스파게티</dd></div>
+                            <div><dt>주재료</dt><dd>마늘 · 페페론치노</dd></div>
+                            <div><dt>소스 재료</dt><dd>올리브 오일 · 파슬리</dd></div>
+                        </dl>
+                    </div>
+                </article>
+            </div>
+        </main>
+        <footer>
+            <div class="shell footer-inner">
+                <a class="footer-brand" href="index.html">SEMOLA <span>ITALIAN PASTA</span></a>
+                <nav aria-label="하단 메뉴">
+                    <ul>
+                        <li><a href="index.html">홈</a></li>
+                        <li><a href="menu.html">메뉴판</a></li>
+                        <li><a href="invitation.html">초대장 만들기</a></li>
+                    </ul>
+                </nav>
+                <p>© 2026 SEMOLA · 기말 웹퍼블리싱 프로젝트</p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
